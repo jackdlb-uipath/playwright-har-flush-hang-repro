@@ -1,0 +1,15 @@
+{
+  "name": "har-flush-hang-repro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Repro: recordHar flush hangs when a response's raw headers never arrive",
+  "scripts": {
+    "repro": "node repro.js",
+    "repro:extra": "REPRO_MODE=extra node repro.js",
+    "repro:finished": "REPRO_MODE=finished node repro.js"
+  },
+  "dependencies": {
+    "playwright": "1.59.1",
+    "ws": "^8.18.0"
+  }
+}
